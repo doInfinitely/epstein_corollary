@@ -1,0 +1,31 @@
+# FastAPI backend
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.25
+aiosqlite==0.19.0
+greenlet==3.3.1
+
+# OAuth and HTTP
+httpx==0.26.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# YouTube API
+google-api-python-client==2.116.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+
+# Reddit API
+praw==7.7.1
+
+# OpenAI for LLM-based relevance
+openai==1.12.0
+
+# Environment variables
+python-dotenv==1.0.1
+
+# CORS
+starlette==0.36.3
